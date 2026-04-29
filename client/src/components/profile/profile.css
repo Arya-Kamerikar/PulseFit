@@ -1,0 +1,16 @@
+.profile-avatar { width:80px;height:80px;border-radius:50%;background:linear-gradient(135deg,var(--aqua),var(--green));display:flex;align-items:center;justify-content:center;font-family:var(--font-head);font-size:28px;font-weight:700;color:var(--black);margin:0 auto 16px;box-shadow:0 0 32px rgba(0,212,255,0.3); }
+.profile-name  { font-family:var(--font-head);font-size:20px;font-weight:700;text-align:center; }
+.profile-sub   { font-size:13px;color:var(--muted);text-align:center;margin-top:4px;margin-bottom:20px; }
+.profile-stats-row { display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:12px; }
+.profile-stat  { text-align:center;padding:14px 10px;border:1px solid rgba(0,212,255,0.1);border-radius:var(--radius-md);background:rgba(255,255,255,0.03); }
+.profile-stat-val   { font-family:var(--font-head);font-size:22px;font-weight:700; }
+.profile-stat-label { font-size:10px;color:var(--muted);margin-top:3px;text-transform:uppercase;letter-spacing:1px; }
+.bmi-tag { font-size:12px;font-weight:500;text-align:center;margin-top:4px;margin-bottom:16px; }
+.profile-totals { display:flex;justify-content:center;gap:24px;margin-top:16px; }
+.profile-total-val   { font-family:var(--font-head);font-size:22px;font-weight:700;text-align:center; }
+.profile-total-label { font-size:11px;color:var(--muted);text-align:center;margin-top:2px; }
+.pref-row  { display:flex;align-items:center;justify-content:space-between;padding:14px 0;border-bottom:1px solid rgba(255,255,255,0.05); }
+.pref-row:last-of-type { border-bottom:none; }
+.pref-title { font-size:14px;font-weight:500;margin-bottom:2px; }
+.pref-desc  { font-size:12px;color:var(--muted); }
+.text-red   { color:var(--red); }
